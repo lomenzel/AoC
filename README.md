@@ -32,4 +32,9 @@ Hier gibt es meine Lösungen zu Advent of Code :)
 |24|🔜|🔜|
 |25|🔜|🔜|
 
+## Jahr 2026
 
+| Tag | Teil 1 | Teil 2| 
+|-|-|-| 
+|1|✅|✅|
+|2|✅|✅|
